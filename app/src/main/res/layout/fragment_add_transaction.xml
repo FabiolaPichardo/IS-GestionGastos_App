@@ -31,7 +31,7 @@
                     android:fontFamily="@font/roboto_medium"
                     android:gravity="center"
                     android:padding="12dp"
-                    android:text="Income" />
+                    android:text="Ingreso" />
 
                 <TextView
                     android:id="@+id/expenseBtn"
@@ -43,7 +43,7 @@
                     android:fontFamily="@font/roboto_medium"
                     android:gravity="center"
                     android:padding="12dp"
-                    android:text="Expense" />
+                    android:text="Gasto" />
             </LinearLayout>
 
             <com.google.android.material.textfield.TextInputLayout
@@ -56,7 +56,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:focusable="false"
-                    android:hint="Select Date" />
+                    android:hint="Seleccionar Fecha" />
             </com.google.android.material.textfield.TextInputLayout>
 
             <com.google.android.material.textfield.TextInputLayout
@@ -68,7 +68,7 @@
                     android:id="@+id/amount"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:hint="Amount"
+                    android:hint="Monto "
                     android:inputType="number" />
             </com.google.android.material.textfield.TextInputLayout>
 
@@ -83,7 +83,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:focusable="false"
-                    android:hint="Category" />
+                    android:hint="Categoria" />
             </com.google.android.material.textfield.TextInputLayout>
 
             <com.google.android.material.textfield.TextInputLayout
@@ -97,7 +97,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:focusable="false"
-                    android:hint="Account" />
+                    android:hint="Cuenta " />
             </com.google.android.material.textfield.TextInputLayout>
 
             <com.google.android.material.textfield.TextInputLayout
@@ -109,7 +109,7 @@
                     android:id="@+id/note"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:hint="Note" />
+                    android:hint="Notas " />
             </com.google.android.material.textfield.TextInputLayout>
 
             <Button
@@ -118,8 +118,9 @@
                 android:layout_height="wrap_content"
                 android:layout_margin="10dp"
                 android:gravity="center"
-                android:text="Save Transaction"
-                app:cornerRadius="3dp" />
+                android:text="Guardar Transicion "
+                app:cornerRadius="3dp"
+                app:iconTint="#85E774" />
 
         </LinearLayout>
     </ScrollView>

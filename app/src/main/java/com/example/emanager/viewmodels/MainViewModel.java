@@ -174,10 +174,10 @@ public class MainViewModel extends AndroidViewModel {
 
     public void addTransactions() {
         realm.beginTransaction();
-        realm.copyToRealmOrUpdate(new Transaction(Constants.INCOME, "Business", "Cash", "Some note here", new Date(), 500, new Date().getTime()));
-        realm.copyToRealmOrUpdate(new Transaction(Constants.EXPENSE, "Investment", "Bank", "Some note here", new Date(), -900, new Date().getTime()));
-        realm.copyToRealmOrUpdate(new Transaction(Constants.INCOME, "Rent", "Other", "Some note here", new Date(), 500, new Date().getTime()));
-        realm.copyToRealmOrUpdate(new Transaction(Constants.INCOME, "Business", "Card", "Some note here", new Date(), 500, new Date().getTime()));
+        realm.copyToRealmOrUpdate(new Transaction(Constants.INCOME, "Negocios", "Efectivo", "Some note here", new Date(), 500, new Date().getTime()));
+        realm.copyToRealmOrUpdate(new Transaction(Constants.EXPENSE, "Inversiones", "Banco", "Some note here", new Date(), -900, new Date().getTime()));
+        realm.copyToRealmOrUpdate(new Transaction(Constants.INCOME, "Renta", "Otros", "Some note here", new Date(), 500, new Date().getTime()));
+        realm.copyToRealmOrUpdate(new Transaction(Constants.INCOME, "Negocios", "Targeta", "Some note here", new Date(), 500, new Date().getTime()));
         // some code here
         realm.commitTransaction();
     }

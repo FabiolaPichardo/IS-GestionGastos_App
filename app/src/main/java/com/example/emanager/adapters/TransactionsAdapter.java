@@ -68,9 +68,9 @@ public class TransactionsAdapter  extends  RecyclerView.Adapter<TransactionsAdap
             @Override
             public boolean onLongClick(View view) {
                 AlertDialog deleteDialog = new AlertDialog.Builder(context).create();
-                deleteDialog.setTitle("Delete Transaction");
-                deleteDialog.setMessage("Are you sure to delete this transaction?");
-                deleteDialog.setButton(DialogInterface.BUTTON_POSITIVE, "Yes", (dialogInterface, i) -> {
+                deleteDialog.setTitle("Eliminar Registro");
+                deleteDialog.setMessage("¿Esta seguro de eliminar este registro?");
+                deleteDialog.setButton(DialogInterface.BUTTON_POSITIVE, "Si", (dialogInterface, i) -> {
                     ((MainActivity)context).viewModel.deleteTransaction(transaction);
                 });
                 deleteDialog.setButton(DialogInterface.BUTTON_NEGATIVE, "No", (dialogInterface, i) -> {

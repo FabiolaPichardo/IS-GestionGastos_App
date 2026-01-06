@@ -23,12 +23,15 @@ public class Constants {
 
     public static void setCategories() {
         categories = new ArrayList<>();
-        categories.add(new Category("Salary", R.drawable.ic_salary, R.color.category1));
-        categories.add(new Category("Business", R.drawable.ic_business, R.color.category2));
-        categories.add(new Category("Investment", R.drawable.ic_investment, R.color.category3));
-        categories.add(new Category("Loan", R.drawable.ic_loan, R.color.category4));
-        categories.add(new Category("Rent", R.drawable.ic_rent, R.color.category5));
-        categories.add(new Category("Other", R.drawable.ic_other, R.color.category6));
+        categories.add(new Category("Salario",R.drawable.ic_salary,R.color.category1));
+        categories.add(new Category("Negocios",R.drawable.ic_business,R.color.category2));
+        categories.add(new Category("Inversiones",R.drawable.ic_investment,R.color.category3));
+        categories.add(new Category("Renta",R.drawable.ic_rent,R.color.category5));
+        categories.add(new Category("Otros",R.drawable.ic_other,R.color.category6));
+
+
+
+
     }
 
     public static Category getCategoryDetails(String categoryName) {
@@ -43,11 +46,11 @@ public class Constants {
 
     public static int getAccountsColor(String accountName) {
         switch (accountName) {
-            case "Bank":
+            case "Banco":
                 return R.color.bank_color;
-            case "Cash":
+            case "Efectivo":
                 return R.color.cash_color;
-            case "Card":
+            case "Tarjeta":
                 return R.color.card_color;
             default:
                 return R.color.default_color;

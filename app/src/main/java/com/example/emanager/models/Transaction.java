@@ -16,13 +16,13 @@ public class Transaction extends RealmObject {
     public Transaction() {
     }
 
-    public Transaction(String type, String category, String account, String note, Date date, double amount, long id) {
-        this.type = type;
-        this.category = category;
-        this.account = account;
-        this.note = note;
-        this.date = date;
-        this.amount = amount;
+    public Transaction(String tipo, String Categorias, String Cuenta, String Notas, Date Fecha, double Monto, long id) {
+        this.type = tipo;
+        this.category = Categorias;
+        this.account = Cuenta;
+        this.note = Notas;
+        this.date = Fecha;
+        this.amount = Monto;
         this.id = id;
     }
 

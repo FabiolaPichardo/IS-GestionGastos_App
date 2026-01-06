@@ -118,11 +118,10 @@ public class AddTransactionFragment extends BottomSheetDialogFragment {
             accountsDialog.setView(dialogBinding.getRoot());
 
             ArrayList<Account> accounts = new ArrayList<>();
-            accounts.add(new Account(0, "Cash"));
-            accounts.add(new Account(0, "Bank"));
-            accounts.add(new Account(0, "PayTM"));
-            accounts.add(new Account(0, "EasyPaisa"));
-            accounts.add(new Account(0, "Other"));
+            accounts.add(new Account(0, "Efectivo"));
+            accounts.add(new Account(0, "Banco"));
+
+            accounts.add(new Account(0, "Otros"));
 
             AccountsAdapter adapter = new AccountsAdapter(getContext(), accounts, new AccountsAdapter.AccountsClickListener() {
                 @Override
